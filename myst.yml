@@ -1,0 +1,20 @@
+version: 1
+
+site:
+  title: Manual de Herramientas Python — UNRN Andina
+  template: book-theme
+
+project:
+  github: https://github.com/INGCOM-UNRN/manual-herramientas-py
+  title: Manual de Herramientas Python
+  subtitle: Documentación de herramientas y satélites Python del ecosistema (Ingreso / UNRN)
+  authors:
+    - name: Cátedra de Programación — UNRN Andina
+      affiliations:
+        - unrn
+  affiliations:
+    - id: unrn
+      name: Universidad Nacional de Río Negro
+      ror: 048zgak80
+  toc:
+    - file: index.md
